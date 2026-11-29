@@ -175,6 +175,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [GPG4Win](https://www.gpg4win.org) – An open source GnuPG front-end for Windows.
 * [Enigmail](https://www.enigmail.net) – Encrypt/decrypt and digitally sign your emails in Thunderbird, Postbox and Interlink.
 * [Mailvelope](https://www.mailvelope.com) – A browser extension to securely encrypt your emails with PGP using webmail providers.
+* [Kage](https://gitlab.com/YKupriyanov/Kage) – A free and open source deniable encrypted vault and MP4/PNG steganography utility for macOS.
 
 ### Aliases
 
@@ -368,6 +369,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [AdAway](https://adaway.org) – An open source ad blocker for Android using the hosts file.
 * [AdGuard](https://adguard.com) – Cross-platform app to get rid of intrusive ads and online tracking.
 * [Blokada](https://blokada.org) – Free and open source ad blocker for Android and iOS.
+* [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) – A free and open source zero-telemetry content and tracker blocker for macOS and iOS.
 * [Better Blocker](https://better.fyi) – A privacy tool for Safari on iPhone, iPad, and Mac.
 * [DNS66](https://github.com/julian-klode/dns66) – DNS-based host blocker for Android.
 * [Pi-hole](https://pi-hole.net) – A network-wide ad blocking solution.
@@ -459,6 +461,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Element](https://element.io) – All-in-one secure chat app for teams, friends and organisations.
 * [Briar](https://briarproject.org) – A peer-to-peer encrypted messaging app for Android.
 * [Conversations](https://conversations.im) – A Jabber/XMPP chat client, designed with ease of use and security in mind.
+* [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) – An open source zero-identity ephemeral messenger disguised as a calculator with 3-hop onion routing.
 * [Ricochet](https://ricochet.im) – Anonymous instant messaging for real privacy.
 * [Session](https://getsession.org) – An end-to-end encrypted messenger that minimises sensitive metadata.
 * [Tox](https://tox.chat) – Send messages, files, create groups and make Tox to Tox audio and video calls.
