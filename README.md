@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) – Open-source iPhone and Android app that runs AI models on the device for chat, vision and speech-to-text, with no account.
