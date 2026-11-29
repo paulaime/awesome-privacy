@@ -355,6 +355,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy) – A flexible DNS proxy, with support for encrypted DNS protocols.
 * [Nebulo](https://git.frostnerd.com/PublicAndroidApps/smokescreen/) – An open-source Android client supporting DNS-over-HTTPS and DNS-over-TLS.
 * [DNSCloak](https://github.com/s-s/dnscloak) – A GUI and wrapper for dnscrypt-proxy 2.
+* [vDNS](https://vdns.one/) – On-device encrypted DNS-over-HTTPS (RFC 8484) client for iOS & iPadOS with zero remote VPN servers, plus free browser-local Apple `.mobileconfig` generator and DoH speed tester.
 
 ## VPN
 
