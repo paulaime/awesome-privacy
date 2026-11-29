@@ -375,6 +375,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 ## Firewalls
 
+* [Kage](https://gitlab.com/YKupriyanov/Kage) – An open source macOS network stealth and telemetry shield with DNS-over-TLS, TLS SNI splitting, 9-feed threat sinkhole, and compromised process freeze.
 * [OpenSnitch](https://github.com/evilsocket/opensnitch) – A GNU/Linux port of the Little Snitch application firewall.
 * [NetGuard](https://netguard.me) – A simple way to block access to the internet per application.
 * [simplewall](https://www.henrypp.org/product/simplewall) – A simple tool to configure Windows Filtering Platform (WFP).
@@ -459,6 +460,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Element](https://element.io) – All-in-one secure chat app for teams, friends and organisations.
 * [Briar](https://briarproject.org) – A peer-to-peer encrypted messaging app for Android.
 * [Conversations](https://conversations.im) – A Jabber/XMPP chat client, designed with ease of use and security in mind.
+* [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) – An open source zero-storage RAM-only messenger over BitTorrent DHT that burns messages in 20 seconds and teleports rooms every 60 seconds.
 * [Ricochet](https://ricochet.im) – Anonymous instant messaging for real privacy.
 * [Session](https://getsession.org) – An end-to-end encrypted messenger that minimises sensitive metadata.
 * [Tox](https://tox.chat) – Send messages, files, create groups and make Tox to Tox audio and video calls.
@@ -673,6 +675,8 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Aurora Store](https://gitlab.com/AuroraOSS/AuroraStore) – An unofficial, FOSS client to Google's Play Store with an elegant design.
 
 ## Mobile security
+
+* [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) – An open source rootless Android tool that stops 260+ built-in 24/7 firmware spyware services and locks background trackers in a Background Jail.
 
 * ~[Lockdown Privacy](https://lockdownprivacy.com) – An app to block trackers, ads, and badware — in all your apps.~
 * [TrackerControl](https://trackercontrol.org) – An Android app to monitor and control trackers and ads.
