@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [404ME](https://github.com/DamienDrash/404me) – An open-source local app and CLI (alpha) that drafts GDPR deletion requests to data brokers and people-search sites and tracks the deadlines.
