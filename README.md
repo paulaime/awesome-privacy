@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [superbill-npi-cli](https://github.com/hanzili/superbill-npi-cli) – Zero-dependency offline Node.js CLI for CMS NPI Luhn-10 validation and HIPAA Safe Harbor CSV de-identification with zero server uploads.
