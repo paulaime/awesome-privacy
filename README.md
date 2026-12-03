@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Okroh](https://okroh.com) – Desktop AI chat app that keeps chats and memory encrypted on your computer and replaces personal details in a message before it is sent to an AI model.
