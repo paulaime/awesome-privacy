@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [On Air](https://github.com/6801318d8d/on_air) – A tray light for Windows 11 that shows when a program uses the microphone or the webcam or shares the screen, names the program, and asks whether to close it when you have been away.
