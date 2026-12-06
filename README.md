@@ -347,6 +347,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [FlokiNET](https://flokinet.is) – A secure, stable and anonymous web hosting.
 * [Infomaniak](https://www.infomaniak.com) – Professional web hosting, domain name, cloud server, and email service.
 * [Namecheap](https://www.namecheap.com) – Cheap domain names and web hosting.
+* [PhantomVPS](https://phantomvps.com) – VPS and dedicated servers paid in Monero or other crypto, with no ID documents or phone number to sign up.
 
 ## DNS
 
