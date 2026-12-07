@@ -190,6 +190,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [erine.email](https://erine.email) – Unlimited disposable email addresses to avoid spam.
 * [Mailsac](https://mailsac.com) – Open source disposable email hosting.
 * [inboxkitten](https://inboxkitten.com) – Open source disposable email.
+* [Tempmo](https://tempmo.com/) – Free disposable temporary email with no signup, 24-hour auto-deletion, keyless REST API, and Remote MCP endpoint.
 
 ### Self-hosting
 
