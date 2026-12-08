@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Plainsay](https://plainsay.app) – Open-source (MIT) native macOS menu bar dictation app for Apple silicon that runs WhisperKit and NVIDIA Parakeet TDT v3 speech-to-text completely offline on-device without an account.
