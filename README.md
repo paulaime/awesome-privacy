@@ -10,6 +10,7 @@
 
 * [Search engines](#search-engines)
 * [Web browsers](#web-browsers)
+* - [FilerTools](https://filertools.com/) - 270+ client-side PDF, image, ZIP, and file conversion tools that run 100% locally in browser RAM with zero server uploads and offline support.
   * [Cross-platform](#cross-platform)
   * [For Android](#for-android)
   * [For iOS](#for-ios)
