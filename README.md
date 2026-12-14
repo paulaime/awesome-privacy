@@ -592,6 +592,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Darktable](https://www.darktable.org) – An open source photography workflow application and raw developer.
 * [RawTherapee](https://www.rawtherapee.com) – A free, cross-platform raw image processing program.
 * [Filmulator](https://filmulator.org) – A simplified raw editing software with the power of film.
+* [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor and compressor (zero server uploads, no accounts, no ads).
 
 ### Metadata removal
 
