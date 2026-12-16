@@ -110,6 +110,7 @@
 * [Ungoogled Chromium](https://github.com/Eloston/ungoogled-chromium) – Chromium without its built-in Google services or background processes.
 * [Mullvad Browser](https://mullvad.net/en/browser) – A web browser designed to minimize tracking and fingerprints.
 * [LibreWolf](https://librewolf.net) – A privacy-focused and user-friendly browser based on Firefox.
+* [BrowserBox](https://browserbox.io) – A remote browser you host yourself: websites run on your server and only a streamed view reaches your device (paid and closed source; paid evaluation available).
 
 ### For Android
 
