@@ -324,6 +324,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Syncthing](https://syncthing.net) – A continuous file synchronization program.
 * [Rclone](https://rclone.org) – A command line program to manage files on cloud storage.
 * [anon.li Drop](https://anon.li/drop) – An end-to-end encrypted file sharing solution with AES-256-GCM client-side encryption. Share up to 250GB with an expiry of up to 30 days through the web or CLI.
+* [Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share) – Sends photos, files, folders, text, and installed apps between phones on the local network, with no account and no cloud copy.
 
 ## Encryption
 
