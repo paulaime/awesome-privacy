@@ -89,6 +89,7 @@
 * [Screenshot utilities](#screenshot-utilities)
 * [Backup tools](#backup-tools)
 * [Gaming](#gaming)
+* [Data broker removal](#data-broker-removal)
 * [Other](#other)
 
 ## Search engines
@@ -793,6 +794,10 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [OpenEmu](https://openemu.org) – an open source project to bring game emulation to macOS.
 * [Pegasus](https://pegasus-frontend.org) – A cross platform frontend for launching emulators and managing your game collection.
 * [Ludo](https://ludo.libretro.com) – A minimalist frontend for emulators.
+
+## Data broker removal
+
+* [f*ck data brokers](https://databrokers.dev/) - A free and open source local Python CLI and MCP tool for creating, tracking and following up on data-broker deletion and opt-out requests. Runs without an account; users choose recipients and supply the identifying details each broker requires. Removal is not guaranteed. [Source code](https://github.com/gary23w/f-ck_data_brokers).
 
 ## Other
 
