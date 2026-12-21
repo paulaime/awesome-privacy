@@ -710,6 +710,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [rTorrent](https://rakshasa.github.io/rtorrent/) – A commend-line BitTorrent client.
 * [WebTorrent](https://webtorrent.io) – A multi-platform desktop app for streaming torrents.
 * [LibreTorrent](https://gitlab.com/proninyaroslav/libretorrent) – A free torrent client for Android based on libtorrent.
+* [BoltTorrent](https://github.com/Piwqust/BoltTorrent) – An open-source BitTorrent client for Windows and macOS that can seed only through a VPN, with a kill switch.
 
 ## Video editors
 
