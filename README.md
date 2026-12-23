@@ -167,6 +167,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [FairEmail](https://email.faircode.eu) – An open source and privacy oriented email app for Android.
 * [p≡p](https://www.pep.security) – Free and open source email client for Android and iOS.
 * [Kube](https://kube-project.com) – A modern communication and collaboration client for Linux and macOS.
+* [Mail Labs](https://protagonistlabs.app/maillabs/) – A free and open source email client for Windows and Linux, with tracking pixel blocking and OpenPGP.
 
 ### Encryption
 
