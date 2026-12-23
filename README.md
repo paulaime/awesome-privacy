@@ -622,6 +622,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [OsmAnd](https://osmand.net) – Global mobile map viewing and navigation for online and offline OSM maps.
 * [MAPS.ME](https://maps.me) – An open source cross-platform offline maps application.
 * [Magic Earth](https://www.magicearth.com) – A free maps and navigation app based on OpenStreetMap data.
+* [Velorki](https://velorki.com) – An open source bike route planner and navigation app that computes routes on the phone, works offline and needs no account.
 
 ## Translation
 
