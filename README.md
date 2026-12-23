@@ -142,6 +142,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [CanvasBlocker](https://github.com/kkapsner/CanvasBlocker/) – An extension that alters some JS APIs to prevent fingerprinting.
 * [Snowflake](https://snowflake.torproject.org) – An extension that turns your browser into a proxy that connects Tor users in censored regions to the Tor network.
 * [Not for You](https://github.com/preziotte/not-for-you) – An extension that removes the algorithm from every major social media platform.
+* [Frame](https://github.com/frameprivacy/frame-extension) - An open-source (MIT) Manifest V3 extension for Firefox, Chromium browsers, and Safari that adds WebRTC IP leak protection, tracking parameter removal from links, fingerprinting protection, and Global Privacy Control.
 
 ## Email
 
@@ -798,3 +799,5 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Frame Data-Broker Opt-Out Directory](https://frameprivacy.com/tools/data-brokers) - A free, browser-local searchable directory of data broker and people-search opt-out pages for Canada, the United States, and Europe.
+* [Frame Leak Test](https://frameprivacy.com/leak-test) - A free browser test for DNS, WebRTC, and IPv6 leaks, fingerprinting exposure, and Global Privacy Control, with no account required.
