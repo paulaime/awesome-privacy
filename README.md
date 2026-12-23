@@ -335,6 +335,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Tomb](https://www.dyne.org/software/tomb/) – A free and open source system for file encryption on GNU/Linux.
 * [LUKS](https://gitlab.com/cryptsetup/cryptsetup/) – The standard for Linux hard disk encryption.
 * [StegCloak](https://stegcloak.surge.sh) – Hide secrets with invisible characters in plain text securely using passwords.
+* [Zib](https://zib.botvow.org) – Free and open-source zero-knowledge family emergency vault with browser-side AES-GCM encryption and optional 2-of-4 Shamir printable QR PDFs.
 
 ## Hosting providers
 
