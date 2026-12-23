@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Health Vietnam](https://healthvietnam.com) – Zero-PHI open health portal offering 60 browser-private clinical calculators computed client-side with no sign-up, 52 evidence-based health quizzes, and a zero-auth Remote MCP server.
