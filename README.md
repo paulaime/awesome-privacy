@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [Private Apple Pay Shortcuts](https://github.com/scales-baby/private-apple-pay-shortcuts) – Apple Shortcuts recipes that log Apple Pay taps to a file on your iPhone, with no account or bank login (also open source).
