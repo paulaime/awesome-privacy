@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [RunLumi Web Apps](https://runlumi.app/webapps) – Suite of 500 free, local-first browser web apps that process files client-side with no sign-up and no uploads.
