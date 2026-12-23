@@ -380,6 +380,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [simplewall](https://www.henrypp.org/product/simplewall) – A simple tool to configure Windows Filtering Platform (WFP).
 * [Douane](https://douaneapp.com) – A personal firewall that protects a user's privacy.
 * [LuLu](https://objective-see.com/products/lulu.html) – A free, open-source firewall that aims to block unknown outgoing connections on your Mac.
+* [Net Labs](https://protagonistlabs.app/netlabs/) – A firewall and network monitor for Windows and Linux that asks before a program connects (paid and closed source).
 
 ## Password managers
 
