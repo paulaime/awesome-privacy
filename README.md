@@ -599,6 +599,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [ExifCleaner](https://exifcleaner.com) – A free desktop app to clean image metadata.
 * [Imagepipe](https://codeberg.org/Starfish/Imagepipe) – An app to reduce image size and removes exif-tags when sharing images.
 * [mat2](https://0xacab.org/jvoisin/mat2) – A metadata removal tool, supporting a wide range of commonly used file formats.
+* [PDF Redaction & Metadata Leak Checker](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) – An MIT-licensed zero-upload browser tool and CLI to audit PDFs locally for hidden metadata and text left underneath fake black-box redactions.
 
 ## Screen recording
 
