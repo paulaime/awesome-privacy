@@ -369,6 +369,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [AdGuard](https://adguard.com) – Cross-platform app to get rid of intrusive ads and online tracking.
 * [Blokada](https://blokada.org) – Free and open source ad blocker for Android and iOS.
 * [Better Blocker](https://better.fyi) – A privacy tool for Safari on iPhone, iPad, and Mac.
+* [Sidefill Clear](https://apps.apple.com/app/id6848483855) – On-device Safari ad and tracker blocker for iPhone (EasyList + EasyPrivacy) with no account, no analytics and no network requests.
 * [DNS66](https://github.com/julian-klode/dns66) – DNS-based host blocker for Android.
 * [Pi-hole](https://pi-hole.net) – A network-wide ad blocking solution.
 * [RethinkDNS + Firewall](https://rethinkfirewall.com) – Free and open source adblocker and firewall for Android.
