@@ -480,6 +480,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Zulip](https://zulip.com) – Powerful group chat, with threaded conversations.
 * [Dino](https://dino.im) – A modern and open source Jabber/XMPP chat client for the desktop.
 * [Big Blue Button](https://bigbluebutton.org) - A free, open source, web conferencing system for online learning.
+* [Alook](https://alook.ai/discord-alternative) – Open-source (Apache-2.0) multiplayer team and community chat app ($0 per human seat) that keeps local coding agent execution on your own machine ([GitHub](https://github.com/alookai/alook)).
 
 ## Project management
 
