@@ -318,6 +318,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 ## Cloud storage
 
 * [NextCloud](https://nextcloud.com) – A self-hosted productivity platform that keeps you in control.
+* [BharatBox](https://github.com/itspsr/bharatbox) - Self-hosted Google Photos/Drive alternative for families on an old laptop (AGPL, beta).
 * [CryptPad](https://cryptpad.fr) – A zero knowledge and collaborative cloud.
 * [Seafile](https://www.seafile.com) – An open source file sync & share solution.
 * [Tresorit](https://tresorit.com) – An end-to-end encrypted file sync and sharing solution.
