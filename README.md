@@ -463,6 +463,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Session](https://getsession.org) – An end-to-end encrypted messenger that minimises sensitive metadata.
 * [Tox](https://tox.chat) – Send messages, files, create groups and make Tox to Tox audio and video calls.
 * [Delta Chat](https://delta.chat) – A decentralized communication app using the existing e-mail server network.
+* [Ephemeral Chat](https://ephemeral.nexuslink.gg/) – Encrypted browser chat that pairs two people directly over WebRTC, keeps messages in RAM, and uses X25519 key exchange with AES-256-GCM.
 
 ## Video and voice calling
 
