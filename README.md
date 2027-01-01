@@ -615,6 +615,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Collabora](https://www.collaboraoffice.com) – A cloud, mobile and desktop enterprise office suite.
 * [CryptPad](https://cryptpad.fr) – A zero knowledge and collaborative cloud.
 * [AbiWord](http://www.nl.abisource.com) – A free word processing program similar to Microsoft Word.
+* [Easy Seal](https://seal.oncebench.com/en) – An open-source, 100% browser-local electronic seal maker and PDF stamper with zero server uploads and offline PWA support.
 
 ## Maps and navigation
 
