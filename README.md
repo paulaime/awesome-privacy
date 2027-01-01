@@ -597,6 +597,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) – An Android app to remove Exif data from pictures before sharing them.
 * [ExifCleaner](https://exifcleaner.com) – A free desktop app to clean image metadata.
+* [LocalMetaClean](https://localmetaclean.com/) – A free, zero-upload browser metadata remover and viewer for MP4/MOV videos, PDFs, and photos (no account required; core MP4 parser is MIT open source).
 * [Imagepipe](https://codeberg.org/Starfish/Imagepipe) – An app to reduce image size and removes exif-tags when sharing images.
 * [mat2](https://0xacab.org/jvoisin/mat2) – A metadata removal tool, supporting a wide range of commonly used file formats.
 
