@@ -471,6 +471,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [Linphone](https://www.linphone.org) – An open source SIP client for HD voice/video calls.
 * [Mumble](https://www.mumble.info) – A free, open source, low latency, high quality voice chat application.
 * [Nextcloud Talk](https://nextcloud.com/talk/) – Screensharing, online meetings & web conferencing without data leaks.
+* [Meetful](https://meetful.com) – Bot-free browser video meetings with direct peer-to-peer WebRTC for 1:1 calls, zero-login guest joins, and private-by-default recordings.
 
 ## Team communication
 
