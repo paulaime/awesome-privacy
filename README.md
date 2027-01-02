@@ -599,6 +599,7 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 * [ExifCleaner](https://exifcleaner.com) – A free desktop app to clean image metadata.
 * [Imagepipe](https://codeberg.org/Starfish/Imagepipe) – An app to reduce image size and removes exif-tags when sharing images.
 * [mat2](https://0xacab.org/jvoisin/mat2) – A metadata removal tool, supporting a wide range of commonly used file formats.
+* [StayLocalKit EXIF Remover](https://staylocalkit.com/tools/remove-exif) – A free browser-based tool that strips EXIF, GPS, XMP, and IPTC metadata from JPEG, PNG, and WebP images locally at the byte level without re-encoding or uploading.
 
 ## Screen recording
 
