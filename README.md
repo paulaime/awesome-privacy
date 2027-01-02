@@ -798,3 +798,4 @@ _Note that it is pretty redundant to use uBlock Origin + Privacy Badger as it se
 
 * [Zero Data App](https://0data.app) – Apps that let you own 100% of your data.
 * [Budget Zen](https://budgetzen.net) – A simple and end-to-end encrypted budget and expense managemer (also open source).
+* [FineDot](https://finedot.app/) – Native Apple Silicon Mac-to-Mac remote desktop (macOS 15+) using direct end-to-end encrypted LAN or Tailscale connections with no account or cloud relay.
